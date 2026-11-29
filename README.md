@@ -1,1 +1,1 @@
-# iplacex-cine-api-fernanda_diaz
+API REST Express para administración de películas favoritas de empleados de IPLACEX
